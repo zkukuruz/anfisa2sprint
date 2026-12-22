@@ -1,1 +1,6 @@
+asgiref==3.11.1
 Django==3.2.16
+django_debug_toolbar==3.8.1
+pytz==2026.6
+sqlparse==0.5.5
+typing_extensions==4.16.0
